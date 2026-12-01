@@ -46,7 +46,9 @@ A personal portfolio project comprising three Power BI report pages: Sales Dashb
 Power BI Desktop, KPI reporting, trend analysis, geographical visualization, decomposition trees, waterfall charts, treemaps, conditional formatting and business reporting.
 
 ## Dashboard Preview
-The three-page dashboard PDF is pending upload.
+[View the three-page Sales & Order Management dashboard (PDF)](./Sales_Order_Management.pdf)
+
+This PDF is a static export of the Power BI report.
 
 ## Data and Limitations
 This practice project is documented from exported dashboard pages. Original PBIX and source datasets are not yet available in the repository. Currency is not specified in the export. Summed discount rates should not be interpreted as an overall discount percentage. Underlying calculations and transformations have not been independently verified.
